@@ -1,9 +1,24 @@
-# Resistor Colour Code Guide
+# Resistor Colour Code — Guide
 
-Arabic educational web guide explaining resistor colour bands, their numerical values, and examples of calculating resistance. The existing page includes colour reference material and practical tips.
+**Arabic electronics reference · earlier website version**
 
-## View locally
+A static Arabic guide for understanding resistor colour bands. It covers the band-value reference, manual calculation and worked examples.
 
-Open `index.html` with a modern browser. Preserve the adjacent source and asset paths. Check the existing media and third-party licenses before further reuse or deployment.
+[**Open the existing interactive website →**](https://boodybo.github.io/Resistor-Calculator/)
 
-[View the verified GitHub Pages website](https://boodybo.github.io/Resistor-Calculator/).
+## What to explore
+
+- Colour-band reference and value table.
+- Step-by-step resistance calculation.
+- Examples and practical tips.
+
+## Run locally
+
+Clone or download this repository and open [`index.html`](index.html) in a modern browser. Keep the source and adjacent asset paths intact.
+
+- [`index.html`](index.html)
+- [`script.js`](script.js)
+
+## Scope and attribution
+
+Earlier reference version. For an interactive four-band input, see [Resistor Calculator v2](https://github.com/boOdybo/Resistor-Calculator-v2). These repositories share substantial code, so treat them as versions of a single learning project rather than independent achievements. Existing media and third-party licensing should be reviewed before further redistribution.
