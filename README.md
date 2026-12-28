@@ -6,4 +6,4 @@ Arabic educational web guide explaining resistor colour bands, their numerical v
 
 Open `index.html` with a modern browser. Preserve the adjacent source and asset paths. Check the existing media and third-party licenses before further reuse or deployment.
 
-The GitHub Pages deployment is not currently verified live. The repository can be reviewed directly.
+[View the verified GitHub Pages website](https://boodybo.github.io/Resistor-Calculator/).
